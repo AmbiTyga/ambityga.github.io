@@ -1,13 +1,13 @@
 # Site settings
 name: Ambesh Shekhar
-title: Ambesh Shekhar | Machine Learning Researcher
-description: I learn, I develop, I breathe in machine learning.
-url: http://ambityga.github.io/
+title: Ambesh Shekhar | Full-Stack AI Developer
+description: Full-stack AI developer working across deep learning, backend systems, and product interfaces.
+url: https://ambityga.dev
 baseurl: ""
 email: ambesh.sinha@gmail.com
-cover: http://ambityga.github.io/img/og.jpg
-logo: http://ambityga.github.io/img/logo-black.png
-resume: https://ambityga.github.io/resume
+cover: https://ambityga.dev/img/og.jpg
+logo: https://ambityga.dev/img/logo-black.png
+resume: https://ambityga.dev/resume/
 google_verify: 22x1tQ2NU74XPFxGdy0ApDyU1yxKPU5iymeIeO-roUU
 social:
   - title: email

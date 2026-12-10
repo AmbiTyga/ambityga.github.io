@@ -12,7 +12,10 @@
           </h2>
           <ul>
             {% for dev in site.data.skills.development %}
-            <li class="dev-item">{{dev.item}}</li>
+            <li class="dev-item">
+              {% if dev.icon %}<img class="skill-icon" src="{{ dev.icon }}" alt="" width="25" height="25" loading="lazy">{% endif %}
+              <span>{{ dev.item | escape }}</span>
+            </li>
             {% endfor %}
           </ul>
         </div>
@@ -37,7 +40,10 @@
             </h2>
             <ul class="list">
               {% for tool in site.data.skills.tools %}
-              <li class="list-item"><img class="item-svg" src="img/icons/checkmark.svg" alt="checkmark"/>{{tool.item}}</li>
+              <li class="list-item tool-item">
+                <img class="skill-icon" src="{{ tool.icon }}" alt="" width="20" height="20" loading="lazy">
+                <span>{{ tool.item | escape }}</span>
+              </li>
               {% endfor %}
             </ul>
           </div>
@@ -48,7 +54,7 @@
             </h2>
             <ul class="list">
               {% for thing in site.data.skills.knowledge %}
-              <li class="list-item"><img class="item-svg" src="img/icons/checkmark.svg" alt="checkmark"/>{{thing.item}}</li>
+              <li class="list-item"><img class="item-svg" src="img/icons/checkmark.svg" alt=""/>{{thing.item}}</li>
               {% endfor %}
             </ul>
           </div>

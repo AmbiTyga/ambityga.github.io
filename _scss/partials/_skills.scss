@@ -6,11 +6,9 @@
   }
   .skills-flex-wrapper {
     font: 100 30px 'Whitney';
-    height: 17em;
-    flex-flow: column wrap;
+    flex-flow: row wrap;
     @include MQ(M) {
       display: block;
-      height: auto;
     }
     .skills-heading {
       font-family: $Gotham, $sans-serif-stack;
@@ -64,7 +62,6 @@
       &:nth-child(1) {
         width: 40%;
         max-width: 400px;
-        min-height: 450px;
         @include MQ(L) {
           width: 37%;
         }
@@ -100,7 +97,12 @@
     .dev-wrapper {
       display: block;
       .dev-item {
-        display: inline-block;
+        display: inline-flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        vertical-align: top;
         border: 2px solid rgba(57,57,57,.5);
         border-radius: 50%;
         text-align: center;
@@ -108,25 +110,22 @@
         padding: 0px;
         width: 100px;
         height: 100px;
-        line-height: 7;
+        line-height: 1.2;
         font-size: 14px;
         @include MQ(L) {
           width: 80px;
           height: 80px;
           font-size: 14px;
-          line-height: 5.5;
           margin: 5px 5px 5px 0;
         }
         @include MQ(M) {
           width: 100px;
           height: 100px;
-          line-height: 7;
           margin: 1%;
         }
         @include MQ(SM) {
           width: 80px;
           height: 80px;
-          line-height: 5.5;
         } 
       }
     }
@@ -145,14 +144,23 @@
       }
     }
   }
+  .skill-icon {
+    flex: none;
+    object-fit: contain;
+  }
+  .tool-item {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+  }
   .check-wrapper {
     .tools-wrapper,
     .knowledge-wrapper {
       width: 50%;
       display: inline-block;
       vertical-align: top;
-      overflow: hidden;
-      white-space: nowrap;
+      min-width: 0;
+      padding-right: 12px;
       @include MQ(S440) {
         display: block;
         width: 100%;

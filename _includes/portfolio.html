@@ -1,36 +1,44 @@
-<section id="portfolio-section" class="section">
+<section id="{{ include.section }}-section" class="section project-section">
   <div class="section-wrapper">
     <div class="fade-in">
-      <h1 class="section-heading">Some of My Work</h1>
+      <h1 class="section-heading">{{ include.heading | escape }}</h1>
       <span class="divider"></span>
       <div class="portfolio-item-wrapper">
-        {% for project in site.data.portfolio %}
+        {% for project in include.projects %}
         <div class="portfolio-row">
-		 <!--{% if project.title == 'Screentime 2.0' %}screentime{% endif %} if needed put it in class="screenshots.....{here}....."--> 
-          <div class="screenshots">
-            <!--{% if project.title == "Screentime 2.0" %}
-            <img class="img-{{project.img}}" src="img/portfolio/{{project.img}}/{{project.img}}-1.jpg" alt="screentime-1">
-            <img class="img-{{project.img}}" src="img/portfolio/{{project.img}}/{{project.img}}-2.jpg" alt="screentime-2">
-            <img class="img-{{project.img}}" src="img/portfolio/{{project.img}}/{{project.img}}-3.jpg" alt="screentime-3">
-            <img class="img-{{project.img}}" src="img/portfolio/{{project.img}}/{{project.img}}-4.jpg" alt="screentime-4">
-            {% else %}
-			{% endif %}-->
-            <img class="img-lg" src="img/portfolio/{{project.img}}/{{project.img}}.jpg" alt="desktop-screenshot">
-            <img class="img-md" src="img/portfolio/{{project.img}}/{{project.img}}-tablet.jpg" alt="tablet-screenshot">
-            <!--img class="img-sm" src="img/portfolio/{{project.img}}/{{project.img}}-mobile.jpg" alt="mobile-screenshot"-->
-            
+          {% if project.image or project.img or project.video %}
+          <div class="screenshots{% if project.img or project.video %} media-stack{% endif %}">
+            {% if project.image %}
+            <img class="img-lg media-panel is-front" src="{{ project.image }}" alt="{{ project.image_alt | escape }}" loading="lazy">
+            {% elsif project.img %}
+            <img class="img-lg media-panel is-front" src="img/portfolio/{{project.img}}/{{project.img}}.jpg" alt="Desktop screenshot" loading="lazy">
+            <img class="img-md media-panel" src="img/portfolio/{{project.img}}/{{project.img}}-tablet.jpg" alt="Tablet screenshot" loading="lazy">
+            {% endif %}
+            {% if project.video %}
+            <button type="button" class="video-toggle media-panel{% unless project.image or project.img %} is-front{% endunless %}"
+              aria-label="Play or pause the {{ project.title | escape }} walkthrough">
+              <video muted loop playsinline preload="none" poster="{{ project.video_poster }}">
+                <source src="{{ project.video }}" type="video/mp4">
+              </video>
+            </button>
+            {% endif %}
           </div>
+          {% endif %}
           <div class="description-title-container">
             <h2 class="description-title">{{project.title}}</h2>
+            {% if project.demo or project.code %}
             <div class="description-buttons">
-			<a href="{{project.code}}" target="_blank">Code</a>
-             <!-- <a href="{{project.demo}}" target="_blank">Demo</a>
+              {% if project.demo %}
+              <a href="{{ project.demo }}" target="_blank" rel="noopener">{{ project.demo_label | default: "Demo" }}</a>
+              {% endif %}
               {% if project.code %}
-              <a href="{{project.code}}" target="_blank">Code</a>
-              {% endif %} -->
+              <a href="{{ project.code }}" target="_blank" rel="noopener">Code</a>
+              {% endif %}
             </div>
+            {% endif %}
           </div>
           <p class="portfolio-description">{{project.description}}</p>
+          {% if project.used %}
           <div class="used">
             <ul class="used-items">
               {% for item in project.used %}
@@ -38,6 +46,7 @@
               {% endfor %}
             </ul>
           </div>
+          {% endif %}
         </div>
         <span class="divider"></span>
         {% endfor %}

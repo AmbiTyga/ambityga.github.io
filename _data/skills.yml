@@ -1,32 +1,56 @@
 development:
   - item: Python
-  - item: C/C++
-  - item: Java
+    icon: img/icons/skills/python.png
+  - item: TypeScript
+    icon: img/icons/skills/typescript.png
   - item: JavaScript
-  - item: Tensorflow
-  - item: Pytorch
-  - item: Blender
-  - item: Unity
-  - item: Raspbian
-
-# design:
-#   - item: sketch
-#   - item: adobe-photoshop
-#   - item: adobe-indesign
-#   - item: adobe-illustrator
-#   - item: invision
+    icon: img/icons/skills/javascript.png
+  - item: Rust
+    icon: img/icons/skills/rust.png
+  - item: SQL
+  - item: React
+    icon: img/icons/skills/react.png
+  - item: Node.js
+    icon: img/icons/skills/nodedotjs.png
+  - item: FastAPI
+    icon: img/icons/skills/fastapi.png
+  - item: PyTorch
+    icon: img/icons/skills/pytorch.png
+  - item: TensorFlow
+    icon: img/icons/skills/tensorflow.png
 
 tools:
-  - item: Git + Github
-  - item: Unix Commands
-  - item: PyCharm
-  - item: Arduino
-  - item: ArduPilot
-  - item: OverLeaf
+  - item: Google ADK
+    icon: img/icons/skills/adk.png
+  - item: Claude Agent SDK
+    icon: img/icons/skills/claude.png
+  - item: LangGraph
+    icon: img/icons/skills/langgraph.png
+  - item: LiveKit Agents
+    icon: img/icons/skills/livekit.png
+  - item: Hugging Face Transformers
+    icon: img/icons/skills/huggingface.png
+  - item: Prefect
+    icon: img/icons/skills/prefect.png
+  - item: Vertex AI
+    icon: img/icons/skills/googlecloud.png
+  - item: pytest
+    icon: img/icons/skills/pytest.png
+  - item: Docker
+    icon: img/icons/skills/docker.png
+  - item: Kubernetes
+    icon: img/icons/skills/kubernetes.png
+  - item: Git and GitHub
+    icon: img/icons/github.svg
+  - item: Unix
+    icon: img/icons/code.png
 
 knowledge:
-  - item: Programming
-  - item: Machine Learning
-  - item: Research
-  - item: Robotics
-  - item: Designing
+  - item: Deep learning
+  - item: Agent evaluation
+  - item: LLM judge calibration
+  - item: Retrieval-augmented generation
+  - item: Relation extraction
+  - item: Question generation
+  - item: Diffusion model fine-tuning
+  - item: Backend development

@@ -8,7 +8,7 @@
       <div class="center">
         <h1 class="section-heading">Experience</h1>
         <span class="divider center"></span>
-        <p class="experience-description">Thanks to my college, I was able to get deeper insights into the fields of my interest and was able to undertake research in machine learning.</p>
+        <p class="experience-description">My work spans deep learning, backend engineering, and AI product development.</p>
       </div>
       <div class="experience-wrapper">
         <div id="timeline">
@@ -17,7 +17,12 @@
             <div class="timeline-content">
               <h2 class="position">{{item.position}}</h2>
               <h3 class="company"><a href="{{item.url}}" target="_blank">{{item.company}}</a></h3>
-              <p class="job-desc">{{item.description}}</p>
+              {% if item.description %}
+              <p class="job-desc">{{ item.description }}</p>
+              {% endif %}
+              {% for highlight in item.highlights %}
+              <p class="job-desc">{{ highlight }}</p>
+              {% endfor %}
             </div>
             <div class="timeline-img">
               <div class="sprite {{item.sprite}}"></div>

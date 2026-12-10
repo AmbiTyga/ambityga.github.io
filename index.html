@@ -9,8 +9,9 @@ layout: default
   {% include skills.html %}
   {% include experience.html %}
   {% include resume_btn.html %}
-  {% include portfolio.html %}
+  {% include portfolio.html section="portfolio" heading="Some of My Work" projects=site.data.portfolio %}
   {% include github_btn.html %}
+  {% include portfolio.html section="research" heading="Research & Publications" projects=site.data.research %}
   {% include contact.html %}
   {% include footer.html %}
 </div>

@@ -1,18 +1,18 @@
 - row: row1
   services:
-    - heading: Academics
+    - heading: AI Applications
       sprite: webdev
-      text: Completed my bachelor's engineering course from Birla Institute of Technology, Mesra. Solving daily problems through my skills and experience.
+      text: Build product interfaces around model outputs and AI workflows.
 
-    - heading: Machine Learning
+    - heading: Deep Learning
       sprite: ui
-      text: Practicing machine learning and data science. Getting my hands dirty on kaggle dataset and understanding methods proposed by researchers in their work.
+      text: Train and fine-tune language and image models.
 - row: row2
   services:
-    - heading: Programmer 
+    - heading: Backend Engineering
       sprite: xd
-      text: I practice my coding on various platforms and compete with my friends. I use this quirk to help others by guiding them or helping them in their work.
+      text: Develop the infrastructure that supports user-facing features.
 
-    - heading: Secretary
+    - heading: Product Prototyping
       sprite: wit
-      text: I was a former secretary, technical support and one of the people who established the <strong>Technical Club at Birla Institute of Technology</strong> aiming to provide a platform for students intrigued by the concepts of machine learning  and IoT and to make them aware of the current working ambience in this field by encouraging them to take part in different competitions and research.
+      text: Turn product ideas into interactive demos people can try.

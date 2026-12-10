@@ -1,12 +1,22 @@
+- position: Full-Stack AI Developer
+  company: CloudSufi
+  url: https://www.cloudsufi.com/
+  description: Build AI agents for investment research, market forecasting, and personalized financial news. Develop pre-release evaluation pipelines that simulate multi-turn conversations, check tool calls, and catch failures before deployment.
+  sprite: industry
+  date: April 2025 – Present
+
 - position: ML Engineer
-  company: hike.in
+  company: Hike
   url: https://www.hike.in/
-  description: Machine learning engineer, working on speech technologies and their applications in deep learning.
-  sprite: university
-  date: December 2021 - Present
-  
+  highlights:
+    - Trained a BART model using the REBEL framework to extract subject–relation–object triplets from text, then used T5 to generate questions from the extracted triplets.
+    - Fine-tuned Stable Diffusion 2 on Hike’s avatar images with DreamBooth. Precomputed the encoder outputs as tensors so the U-Net could load them directly during training, avoiding repeated encoding.
+    - Developed backend infrastructure for Hike’s cricket quiz app.
+  sprite: industry
+  date: December 2021 – March 2025
+
 - position: ML Intern
-  company: hike.in
+  company: Hike
   url: https://www.hike.in/
   description: Machine learning engineer intern, implementing machine learning models and learning different approaches to solve business problems. Coordinating with team, and managing project development.
   sprite: university
@@ -15,16 +25,16 @@
 - position: Undergraduate Student
   company: Birla institute of Technology, Mesra
   url: http://www.bitmesra.ac.in/
-  description: Candidate for Bachelor of Engineering in Computer Science &amp; Engineering with a concentration in Machine learning and a minor in Robotics. <strong>Graduating in Spring 2021.</strong>
+  description: Completed a Bachelor of Engineering in Computer Science &amp; Engineering.
   sprite: university
   date: 2017 - 2021
 
 - position: Research Intern
   company: ENSTA Paris
   url: https://www.ensta-paris.fr/
-  description: Working under Researcher Natalia Díaz Rodríguez on analyzing parisitic images to classify their taxonomy.
+  description: Worked with Natalia Díaz Rodríguez on classifying the taxonomy of parasites from images.
   sprite: research
-  date: February 2021 - Present
+  date: Started February 2021
 
 
 - position: Research Assistant

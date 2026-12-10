@@ -2,6 +2,14 @@
 <meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>{{ site.title }}</title>
+{% if page.url == "/" %}
+<link rel="canonical" href="{{ site.url }}/">
+<script>
+  if (window.location.hostname === 'ambityga.github.io') {
+    window.location.replace('https://ambityga.dev' + window.location.pathname + window.location.search + window.location.hash);
+  }
+</script>
+{% endif %}
 <link rel="icon" type="image/png" href="/img/logo-black.png" hreflang="en-us">
 <meta property="og:title" content="{{site.title}}" />
 <meta property="og:description" content="{{site.description}}" />

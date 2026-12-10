@@ -22,7 +22,11 @@
   title: Portfolio
   number: 5
 
+- section: research
+  title: Research & Publications
+  number: 6
+
 - section: contact
   title: Contact
-  number: 6
+  number: 7
 

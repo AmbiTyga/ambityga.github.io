@@ -1,0 +1,54 @@
+- title: Automated-Medical-Assistance
+
+  code: https://github.com/AmbiTyga/Automated-Medical-Assistance
+  description: Automated Medical Assistance is my research, where we developed a conversational dialogue system that is able to provide better consultation during the need and is able to answer any queries related to one’s health.
+  img: AMS
+  used:
+    - thing: BERT
+    - thing: GPT2
+    - thing: BART
+    - thing: Hugging Face-Transformers
+    - thing: Pytorch
+- title: Analysis of Resource-efficient Predictive Models for Natural Language Processing
+
+  description: In this paper, we presented an analyses of the resource efficient predictive models, present in the machine learning field for resource constraint devices. These models try to minimize resource requirements like RAM and storage without hurting the accuracy much. We utilized these models on multiple benchmark natural language processing tasks, which were sentimental analysis, spam message detection, emotion analysis and fake news classification.
+  img: RNLP
+  used:
+    - thing: Binary Neighbor Compression
+    - thing: Random Forest
+    - thing: SVM
+    - thing: Naive Bayes
+    - thing: ProtoNN
+    - thing: Bonsai Tree
+
+- title: Character Level Pretrained Language Model for Extracting Support Phrases for Sentiment Labels
+
+  description: A novel character-level pretrained language model framework which utilizes the transformers and character-level language models to extract sentiment phrases.
+  img: clplm
+  used:
+    - thing: Hugging Face-Transformers
+    - thing: Char-level Transformers
+    - thing: RNN
+    - thing: CNN
+    - thing: WaveNet
+- title: MemSem
+
+  code: https://github.com/AmbiTyga/MemSem
+  description: MemSem is a multi-modal framework for sentimental analysis of memes. With the help of multi modal architecture it extract features from the input to provide a meaningful analysis for a meme, whether its offensive, humorous or non-sense. The project is published in IEEE BigMM 2020 Publications and is still in progress.
+  img: memsem
+  used:
+    - thing: Tensorflow
+    - thing: Hugging Face transformer
+    - thing: Python Reddit API Wrapper
+    - thing: google-images-downloader
+    - thing: NLTK
+    - thing: Pytessaract
+
+- title: QuesBELM
+
+  code: https://github.com/AmbiTyga/QuesBELM
+  description: QuesBELM is a natural question answering system, based on natural language processing and ensemble methods. It works on an ensemble model of BERT-base, Albert-xxl and BERT-large. Trained on SQuad2.0 dataset, preprocessed and sampled to provide better results. It produces outstanding results and is helpful for researches related to natural question answering.
+  img: belm
+  used:
+    - thing: Pytorch
+    - thing: Hugging Face transformer

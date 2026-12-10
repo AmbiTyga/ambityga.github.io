@@ -1,4 +1,4 @@
-#portfolio-section {
+.project-section {
   .section-wrapper {
     padding-bottom: 50px;
   }
@@ -35,6 +35,56 @@
         display: block;
         padding-top: 45.5%;
         content: "";
+      }
+      &.media-stack {
+        overflow: visible;
+        isolation: isolate;
+        &:after {
+          padding-top: 36.6%;
+        }
+        .media-panel {
+          position: absolute;
+          bottom: 0;
+          left: 0;
+          right: auto;
+          width: 58.5%;
+          border-radius: 2px;
+          transform-origin: left bottom;
+          // Scale the 58.5% foreground to 53.75% and align it with the right edge.
+          transform: translateX(79.06%) scale(0.9188);
+          transition: transform 360ms cubic-bezier(.22, 1, .36, 1);
+          z-index: 1;
+          &.is-front {
+            transform: translateX(0) scale(1);
+            z-index: 2;
+            box-shadow: 12px 6px 26px rgba(0, 0, 0, 0.75);
+          }
+        }
+        img.media-panel {
+          height: 100%;
+          object-fit: contain;
+          object-position: bottom;
+          background: #141414;
+        }
+        .video-toggle {
+          padding: 0;
+          border: 0;
+          background: transparent;
+          cursor: pointer;
+          &:disabled {
+            cursor: default;
+          }
+        }
+        video {
+          display: block;
+          width: 100%;
+          border-radius: inherit;
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .media-panel {
+            transition: none;
+          }
+        }
       }
       &.screentime {
         &:after {
